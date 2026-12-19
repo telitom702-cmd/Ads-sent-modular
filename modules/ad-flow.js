@@ -127,7 +127,7 @@ function render(ctx, c, n, steps) {
 
 <meta name="robots" content="noindex">
 
-<title>Dreamlinkerin</title>
+<title>DreamLinkerin</title>
 
 ${ad(c, n, "head")}
 
